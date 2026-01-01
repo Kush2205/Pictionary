@@ -1,0 +1,19 @@
+{
+  "name": "ws-backend",
+  "module": "index.ts",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@types/dotenv": "^8.2.3",
+    "@types/ws": "^8.18.1",
+    "dotenv": "^17.2.3",
+    "ioredis": "^5.8.2",
+    "ws": "^8.18.3"
+  }
+}
